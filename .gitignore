@@ -1,0 +1,50 @@
+# -----------------------------------------------------------
+# FICHIER .GITIGNORE POUR PROJET PYTHON FINANCIER/ÉCONOMÉTRIQUE
+# -----------------------------------------------------------
+
+# 1. Environnements Virtuels (Très important : évitez de commettre les dépendances)
+venv/
+.venv/
+env/
+
+# 2. Fichiers de Compilation et Cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.dist-info/
+*.egg-info/
+
+# 3. Fichiers Jupyter Notebooks (sorties/checkpoints)
+.ipynb_checkpoints/
+# Optionnel: Si vous ne voulez pas versionner les notebooks eux-mêmes:
+# *.ipynb 
+
+# 4. Fichiers de Sortie, Données et Résultats (Éviter les fichiers volumineux/temporaires)
+# Les données financières brutes doivent être téléchargées, pas versionnées.
+data/
+output/
+results/
+temp/
+*.csv
+*.xlsx
+*.parquet
+
+# Fichiers de Graphiques et Images
+*.png
+*.jpg
+*.pdf
+
+# Fichiers de Modèles Sauvegardés (pickle, h5, pour la librairie arch)
+*.h5
+*.pkl
+*.pickle
+model_results.txt # Les sommaires des estimations
+
+# 5. Configurations Locales et Sécurité
+# Ne jamais commettre les fichiers qui contiennent des clés API (ex: Alpha Vantage, FRED, etc.)
+*.env
+.env
+config.ini
+secrets.py
+.vscode/ #
